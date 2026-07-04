@@ -98,7 +98,7 @@ def home(request):
                 max_prob, predicted_class_idx = torch.max(probabilities, 1)
 
             # Confidence threshold
-            threshold = 0.80
+            threshold = 0.90
             if max_prob.item() < threshold:
                 class_name = "No masks of this type found"
                 description = "The model is not confident in its prediction for the uploaded image."
